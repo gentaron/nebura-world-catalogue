@@ -1,23 +1,21 @@
-# newnebura
+# Nebura 世界設定総目録
 
-> A HTML project by gentaron
+## 対象
 
-## Overview
+架空のE16星系に関する百科事典、カードゲーム、世界設定をまとめた閲覧サイトです。ウェブアプリ マニフェストを同梱します。
 
-This is a HTML project. Please see the source code for details.
+## 閲覧
 
-## Tech Stack
+[`index.html`](index.html) が入口です。[`wiki/`](wiki/) と [`card-game.html`](card-game.html) を収録しています。
 
-- Language: HTML, CSS, JavaScript
-- Architecture: flat
+## ローカル確認
 
-## Getting Started
-
-```bash
-git clone https://github.com/gentaron/newnebura.git
-cd newnebura
+```sh
+python3 -m http.server 8000
 ```
 
-## License
+`http://localhost:8000/index.html` を開きます。
 
-MIT
+## ライセンス
+
+[MIT ライセンス](LICENSE)を参照してください。
